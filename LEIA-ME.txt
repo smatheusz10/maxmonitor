@@ -1,0 +1,16 @@
+MAXMONITOR - FASE 2 (DIAGNOSTICO DE ACESSO)
+
+Este pacote testa se o ambiente do GitHub Actions consegue abrir as quatro paginas indicadas. Ele NAO faz apostas, nao usa login e ainda NAO extrai odds estruturadas nem calcula surebets.
+
+COMO INSTALAR PELO IPHONE
+1. Abra https://github.com/smatheusz10/maxmonitor
+2. Toque em Add file > Upload files.
+3. Envie todos os itens desta pasta, incluindo a pasta .github/workflows.
+4. Toque em Commit changes.
+5. Abra a aba Actions, escolha Diagnostico MaxMonitor e toque em Run workflow.
+6. Quando terminar, abra a execucao e baixe o artefato diagnostico-maxmonitor.
+
+IMPORTANTE
+- Nunca coloque senhas, cookies, tokens ou dados de login das casas no repositorio.
+- O teste pode falhar se os sites bloquearem conexoes automatizadas ou vindas do GitHub Actions.
+- O relatorio informa somente acesso/carregamento e uma amostra de texto da pagina; nao representa um scanner de odds pronto.
